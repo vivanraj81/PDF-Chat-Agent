@@ -1,0 +1,42 @@
+# Secrets - never upload these!
+.env
+.streamlit/secrets.toml
+*.toml
+!.streamlit/config.toml
+
+# Virtual environments (huge, rebuildable)
+venv/
+.venv/
+env/
+ENV/
+
+# Vector database (rebuildable from PDF)
+chroma_db/
+chroma.sqlite3
+
+# Test documents (may contain private info)
+sample.pdf
+*.pdf
+!docs/*.pdf
+
+# Python junk
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+.ipynb_checkpoints/
+
+# Logs
+*.log

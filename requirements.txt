@@ -1,0 +1,14 @@
+# Core RAG stack - pinned for reproducibility (interview-ready)
+langchain==0.3.25
+langchain-google-genai==2.1.10
+langchain-community==0.3.27
+langchain-chroma==0.2.4
+langchain-text-splitters==0.3.9
+
+# Vector DB + PDF parsing
+chromadb==1.0.13
+pypdf==5.9.0
+
+# UI + Config
+streamlit==1.46.1
+python-dotenv==1.1.1
